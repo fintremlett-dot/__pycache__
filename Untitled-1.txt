@@ -1,0 +1,23 @@
+['the', 'cat', 'w', 'a', 's', 'h', 'a', 'p', 'p', 'i', 'l', 'y',
+ 'sat', 'on', 'the', 'mat', 'a', 'n', 'd', 'f', 'e', 'l', 't', 'h', 
+ 'a', 'p', 'p', 'y']
+
+ the
+ cat
+ w
+ a
+ s
+ h
+ p
+ i
+ l
+ y
+ sat
+ on
+ mat
+ n
+ d
+ f
+ e
+ t
+ 
