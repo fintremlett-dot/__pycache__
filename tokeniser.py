@@ -1,3 +1,5 @@
+import math
+
 class Tokeniser:
     '''A class for tokenising text into individual tokens.'''
     def __init__(self):
@@ -91,13 +93,12 @@ class Tokeniser:
                         output.append(char)
         return output
 
-import math
 
 tokeniser = Tokeniser()
-#print(tokeniser.tokenise_on_punctuation('the cat sat on the mat yesterday'))
+print(tokeniser.tokenise_on_punctuation('the cat sat on the mat yesterday'))
 tokeniser.train('The cat sat on the mat yesterday')
-#print(repr(tokeniser.tokenise('the cat sat')))
-#print(repr(tokeniser.tokenise('the cat sat happily', use_unk = True)))
+print(repr(tokeniser.tokenise('the cat sat')))
+print(repr(tokeniser.tokenise('the cat sat happily', use_unk = True)))
 #print(repr(tokeniser.tokenise("Budget : l’effort demandé aux départements sera réduit «très significativement», annonce Michel Barnier", use_unk=True)))
 #print(repr(tokeniser.tokenise_with_count_threshold('the cat is happy when sat', 1)))
 #print(repr(tokeniser.tokenise_with_count_threshold('the cat sat', 2, use_unk=True)))
