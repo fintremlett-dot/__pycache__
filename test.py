@@ -12,26 +12,20 @@ else:
         brown_corpus = inp.read()
 brown_250 = brown_corpus[:250]
 
-from tokeniser import Tokenise
+from tokeniser import Tokeniser
 from tokeniser import get_stats
 
 tokeniser = Tokeniser()
-#print(tokeniser.tokenise_on_punctuation(brown_250))
+print(tokeniser.tokenise_on_punctuation(brown_250))
 tokeniser.train(brown_corpus)
-#print(repr(tokeniser.tokenise(brown_250)))
-#print(repr(tokeniser.tokenise(brown_250, use_unk = True)))
-#print(repr(tokeniser.tokenise("Budget : l’effort demandé aux départements sera réduit «très significativement», annonce Michel Barnier", use_unk=True)))
-#print(repr(tokeniser.tokenise_with_count_threshold(brown_250, 1000)))
-#print(repr(tokeniser.tokenise_with_count_threshold(brown_250, 1000, use_unk=True)))
-#print(repr(tokeniser.tokenise_with_freq_threshold(brown_250, 0.00001)))
-#print(repr(tokeniser.tokenise_with_freq_threshold(brown_250, 0.00001, use_unk = True)))
+print(repr(tokeniser.tokenise(brown_250)))
+print(repr(tokeniser.tokenise(brown_250, use_unk = True)))
+print(repr(tokeniser.tokenise("Budget : l’effort demandé aux départements sera réduit «très significativement», annonce Michel Barnier", use_unk=True)))
+print(repr(tokeniser.tokenise_with_count_threshold(brown_250, 1000)))
+print(repr(tokeniser.tokenise_with_count_threshold(brown_250, 1000, use_unk=True)))
+print(repr(tokeniser.tokenise_with_freq_threshold(brown_250, 0.00001)))
+print(repr(tokeniser.tokenise_with_freq_threshold(brown_250, 0.00001, use_unk = True)))
 
 
-raw_bytes_austen = urllib.request.urlopen(
-    'https://www.gutenberg.org/cache/epub/1342/pg1342.txt')
-pride_and_prejudice = raw_bytes_austen.read().decode('utf-8').replace('\r\n', '\n').replace('\ufeff', '')
-
-pride_and_prejudice_tokenised = tokeniser.tokenise_with_count_threshold(pride_and_prejudice, 5)
-
-brown_tokenised = tokeniser.tokenise_with_count_threshold(brown_250, 1000)
+#brown_tokenised = tokeniser.tokenise_with_count_threshold(brown_250, 1000)
 print(get_stats(brown_tokenised))

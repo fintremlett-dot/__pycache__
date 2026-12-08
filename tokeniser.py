@@ -6,7 +6,7 @@ class Tokeniser:
         self.punctuation = ['!', '"', '#', '%', '&', "'", '(', ')', '*',
                             ',', '-', '.', '/', ':', ';', '?', '@', '[',
                             ']', '\\', '_', '{', '}', '¡', '§', '«', 
-                            '¶', '·', '»', '¿', '‘', '’', '“', '”', '–—']
+                            '¶', '·', '»', '¿', '‘', '’', '“', '”', '–—'] # list of possible punctuation characters
         self.vocab = []
         self.trained = False
 
