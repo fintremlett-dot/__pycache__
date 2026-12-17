@@ -97,13 +97,7 @@ class Tokeniser:
 tokeniser = Tokeniser()
 print(tokeniser.tokenise_on_punctuation('the cat sat on the mat yesterday'))
 tokeniser.train('The cat sat on the mat yesterday')
-print(repr(tokeniser.tokenise('the cat sat')))
-print(repr(tokeniser.tokenise('the cat sat happily', use_unk = True)))
-#print(repr(tokeniser.tokenise("Budget : l’effort demandé aux départements sera réduit «très significativement», annonce Michel Barnier", use_unk=True)))
-#print(repr(tokeniser.tokenise_with_count_threshold('the cat is happy when sat', 1)))
-#print(repr(tokeniser.tokenise_with_count_threshold('the cat sat', 2, use_unk=True)))
-#print(repr(tokeniser.tokenise_with_freq_threshold('the cat sat on the dog', 0.1)))
-#print(repr(tokeniser.tokenise_with_freq_threshold('the cat sat on the dog', 0.1, use_unk = True)))
+
 
 sentence_tokenised = tokeniser.tokenise('the cat was happily ' \
 'sat on the mat and felt happy', 2)
