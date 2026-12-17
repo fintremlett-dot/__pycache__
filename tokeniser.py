@@ -52,6 +52,7 @@ class Tokeniser:
                     for char in token:
                         output.append(char)    
         return output
+    
     def tokenise_with_count_threshold(self, text, threshold, use_unk = False):
         '''First splits on whitespace, then checks how many times a token
         appeared in train. If appears >= threshold, add to output, otherwise, 
@@ -94,13 +95,6 @@ class Tokeniser:
         return output
 
 
-tokeniser = Tokeniser()
-print(tokeniser.tokenise_on_punctuation('the cat sat on the mat yesterday'))
-tokeniser.train('The cat sat on the mat yesterday')
-
-
-sentence_tokenised = tokeniser.tokenise('the cat was happily ' \
-'sat on the mat and felt happy', 2)
 
 
 def get_stats(corpus_tokenised):
@@ -117,7 +111,7 @@ def get_stats(corpus_tokenised):
         'average_token_length': average_token_count,
         'token_length_std': token_length_std
 }
-print(get_stats(sentence_tokenised))
+
 
 
 
